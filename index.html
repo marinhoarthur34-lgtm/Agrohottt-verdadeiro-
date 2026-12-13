@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Agro Hott Agropecuária</title>
+<meta name="description" content="Agro Hott Agropecuária: consulte produtos e faça seu pedido pelo WhatsApp.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; connect-src 'self' https://*.supabase.co; frame-src https://www.google.com; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--g:#0f2a1a;--g2:#17391f;--gd:#2e8b3a;--au:#d4a537;--au2:#f0cf73;--bg:#f7f5ee;--tx:#1b2a20;--card:#fff;--mut:#5b6b60;--ln:#e3dfd0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1a11;--tx:#eef0e6;--card:#12281a;--mut:#a9b8ac;--ln:#24402d}}
+:root[data-theme=dark]{--bg:#0b1a11;--tx:#eef0e6;--card:#12281a;--mut:#a9b8ac;--ln:#24402d}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .5em}
+a{color:inherit}.w{max-width:1080px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--g);color:#fff;border-bottom:2px solid var(--au)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--g);z-index:30}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:.2em;font-size:15px}
+.logo small{display:block;color:var(--au);font-size:8px;letter-spacing:.35em;font-weight:500}
+nav{display:flex;gap:4px;flex-wrap:wrap}nav a{text-decoration:none;padding:8px 11px;border-radius:8px;font-size:14px;color:#e8efe3}
+nav a:hover,nav a.on{background:rgba(212,165,55,.18);color:var(--au2)}
+.btn{display:inline-block;border:0;border-radius:10px;padding:12px 20px;font:600 15px system-ui;cursor:pointer;text-decoration:none;transition:.2s}
+.b1{background:linear-gradient(135deg,var(--au),var(--au2));color:#1b2a20}.b2{background:#25a244;color:#fff}.b3{background:transparent;border:1.5px solid var(--au);color:var(--au2)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.25)}.sm{padding:8px 14px;font-size:14px}
+.hero{background:radial-gradient(ellipse at 70% 20%,#245c34 0,var(--g) 60%);color:#fff;padding:70px 0 80px;text-align:center}
+.hero h1{font-size:clamp(30px,6vw,52px)}.hero p{max-width:560px;margin:0 auto 26px;color:#d6e2d3}.hero .btn{margin:5px}
+.tag{color:var(--au);letter-spacing:.3em;font-size:12px;text-transform:uppercase}
+section{padding:46px 0}.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;overflow:hidden;animation:up .4s both}
+.card .im{aspect-ratio:4/3;background:linear-gradient(135deg,var(--g2),var(--g));display:grid;place-items:center;color:var(--au);font-size:12px}
+.card img{width:100%;height:100%;object-fit:cover}.card .bd{padding:14px}.cat{font-size:12px;color:var(--gd);font-weight:700;text-transform:uppercase}
+.pr{color:var(--au);font-weight:700}.mut{color:var(--mut)}@keyframes up{from{opacity:0;transform:translateY(10px)}}
+.dif{padding:18px;border-left:3px solid var(--au);background:var(--card);border-radius:10px}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--ln);border-radius:9px;background:var(--card);color:var(--tx);font:inherit;margin:4px 0 12px}
+label{font-size:14px;font-weight:600}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{padding:7px 14px;border-radius:99px;border:1px solid var(--ln);background:var(--card);cursor:pointer;font-size:14px;color:var(--tx)}.chip.on{background:var(--g);color:var(--au2);border-color:var(--au)}
+footer{background:var(--g);color:#cfdccb;padding:34px 0 90px;font-size:14px}footer a{color:var(--au2);display:block;padding:3px 0}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;background:#25a244;color:#fff;border-radius:99px;padding:14px 18px;font-weight:700;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.ck{position:fixed;left:12px;right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:50;background:var(--card);border:1px solid var(--au);border-radius:14px;padding:16px;max-width:560px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.doc{max-width:760px}.doc h2{margin-top:1.6em;font-size:20px}.ph{background:rgba(212,165,55,.25);padding:0 4px;border-radius:4px}
+.tbl{overflow-x:auto}.msg{padding:12px;border-radius:10px;background:rgba(212,165,55,.18);margin:10px 0}
+iframe{width:100%;height:280px;border:0;border-radius:12px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w hd"><a class="logo" href="#inicio" aria-label="Agro Hott, início"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 36 16 4h4l-6 14c8-2 14-5 20-10-3 12-12 18-24 18l-2 10z" fill="#d4a537"/><rect x="28" y="4" width="6" height="32" fill="#2e8b3a"/></svg><span>AGROHOTT<small>AGROPECUÁRIA</small></span></a><nav id="nav" aria-label="Principal"></nav></div></header>
+<main id="app" tabindex="-1"></main>
+<footer><div class="w"><div class="grid"><div><b>AGRO HOTT AGROPECUÁRIA</b><br><span id="fc"></span></div><div><b>Legal</b><a href="#termos">Termos de Uso</a><a href="#privacidade">Política de Privacidade</a><a href="#cookies">Política de Cookies</a><a href="#imagem">Direitos de Imagem</a><a href="#dados">Proteção de Dados</a></div><div><b>Contato</b><a href="https://wa.me/5533984530234" rel="noopener">WhatsApp +55 33 98453-0234</a><a href="https://www.instagram.com/agrohott" rel="noopener">Instagram @agrohott</a></div></div><p class="mut">© <span id="yr"></span> Agro Hott Agropecuária. Todos os direitos reservados.</p></div></footer>
+<a class="wa" href="https://wa.me/5533984530234" rel="noopener" aria-label="Falar no WhatsApp">WhatsApp</a>
+<div id="ckw"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+const SB_URL="https://jsehahqwbabroeztqmnn.supabase.co",SB_KEY="sb_publishable_cp9dmLO7kPd76uY1gUzxJw_g58Mghcb";
+const WA="5533984530234",IG="https://www.instagram.com/agrohott?evlk=dmo0dXg3YXExbWsz";
+const DEF={cnpj:"",razao:"",endereco:"",horario:"",email:"",mapa:"",resp:""};
+let CFG={...DEF},PRODS=[],CART=[],CAT="Todas",DB=null,ADMIN=false,USER=null;
+const $=(s,e=document)=>e.querySelector(s);
+function h(t,a={},...k){const e=document.createElement(t);for(const[x,v]of Object.entries(a)){if(x==="on")for(const[ev,f]of Object.entries(v))e.addEventListener(ev,f);else if(x==="class")e.className=v;else if(v!==false&&v!=null)e.setAttribute(x,v)}for(const c of k.flat())if(c!=null)e.append(c.nodeType?c:document.createTextNode(c));return e}
+const ok=u=>/^https:\/\//.test(u||"")||/^data:image\//.test(u||"");
+const ph=v=>v?document.createTextNode(v):h("span",{class:"ph"},"[a preencher]");
+const money=v=>v||v===0?"R$ "+Number(v).toLocaleString("pt-BR",{minimumFractionDigits:2}):"";
+const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+CART=ls.get("ah_cart",[]);
+const saveCart=()=>ls.set("ah_cart",CART);
+const ROUTES=[["inicio","Início"],["produtos","Produtos"],["pedido","Pedido"],["contato","Contato"]];
+function go(){const r=(location.hash||"#inicio").slice(1);$("#nav").replaceChildren(...ROUTES.map(([k,t])=>h("a",{href:"#"+k,class:r===k?"on":""},t+(k==="pedido"&&CART.length?" ("+CART.length+")":""))));
+ const f={inicio:home,produtos:catalog,pedido:order,contato:contact,termos:()=>legal("termos"),privacidade:()=>legal("privacidade"),cookies:()=>legal("cookies"),imagem:()=>legal("imagem"),dados:()=>legal("dados"),admin:admin}[r]||nf;
+ $("#app").replaceChildren(f());$("#fc").replaceChildren(CFG.cnpj?"CNPJ "+CFG.cnpj:"",CFG.endereco?h("div",{},CFG.endereco):"");window.scrollTo(0,0);document.title=(r==="inicio"?"":"")+"Agro Hott Agropecuária"}
+function pcard(p){return h("article",{class:"card"},h("div",{class:"im"},ok(p.image)?h("img",{src:p.image,alt:p.name,loading:"lazy"}):"Foto em breve"),h("div",{class:"bd"},h("div",{class:"cat"},p.category||"Geral"),h("h3",{},p.name),h("p",{class:"mut"},p.desc||""),p.price||p.price===0?h("div",{class:"pr"},money(p.price)):"",h("button",{class:"btn b2 sm",on:{click:()=>{add(p);}}},"Solicitar pelo WhatsApp")))}
+function add(p){const i=CART.find(x=>x.id===p.id);i?i.qty++:CART.push({id:p.id,name:p.name,qty:1});saveCart();location.hash="#pedido"}
+function empty(){return h("div",{class:"msg"},"O catálogo está sendo preparado. Enquanto isso, fale com a gente pelo WhatsApp.")}
+function home(){const d=PRODS.filter(p=>p.featured).slice(0,4);
+return h("div",{},h("div",{class:"hero"},h("div",{class:"w"},h("div",{class:"tag"},"Agropecuária"),h("h1",{},"Qualidade e confiança do campo à sua porteira"),h("p",{},"Conheça nossos produtos, monte sua lista e peça direto pelo WhatsApp, sem complicação."),h("a",{class:"btn b1",href:"#produtos"},"Ver produtos"),h("a",{class:"btn b2",href:"https://wa.me/"+WA+"?text="+encodeURIComponent("Olá! Vim pelo site da Agro Hott e gostaria de fazer um pedido."),rel:"noopener"},"Fazer pedido pelo WhatsApp"))),
+h("section",{},h("div",{class:"w"},h("h2",{},"Produtos em destaque"),d.length?h("div",{class:"grid"},d.map(pcard)):empty())),
+h("section",{},h("div",{class:"w"},h("h2",{},"Sobre a Agro Hott"),h("p",{class:"doc"},"A Agro Hott Agropecuária atende produtores e criadores com atendimento direto e organizado. Aqui você consulta os produtos e envia seu pedido pelo WhatsApp, onde confirmamos disponibilidade, valor e condições de compra."))),
+h("section",{},h("div",{class:"w"},h("h2",{},"Nossos diferenciais"),h("div",{class:"grid"},[["Atendimento direto","Pedido simples, com resposta pelo WhatsApp."],["Catálogo organizado","Produtos separados por categoria."],["Privacidade","Pedimos só o necessário e seguimos a LGPD."]].map(([a,b])=>h("div",{class:"dif"},h("b",{},a),h("div",{class:"mut"},b)))))),contact())}
+function catalog(){const cats=["Todas",...new Set(PRODS.map(p=>p.category).filter(Boolean))];const q=h("input",{type:"search",placeholder:"Buscar produto","aria-label":"Buscar produto"});const box=h("div",{class:"grid"});
+const draw=()=>{const t=q.value.toLowerCase();const l=PRODS.filter(p=>(CAT==="Todas"||p.category===CAT)&&(p.name+" "+(p.desc||"")).toLowerCase().includes(t));box.replaceChildren(...(l.length?l.map(pcard):[empty()]))};
+q.addEventListener("input",draw);const chips=h("div",{class:"row"},cats.map(c=>h("button",{class:"chip"+(c===CAT?" on":""),on:{click:()=>{CAT=c;go()}}},c)));draw();
+return h("section",{},h("div",{class:"w"},h("h2",{},"Catálogo"),chips,q,box))}
+function order(){const f=h("form",{novalidate:""});const nome=h("input",{id:"n",maxlength:80,autocomplete:"name"}),cid=h("input",{id:"c",maxlength:60,autocomplete:"address-level2"}),obs=h("textarea",{id:"o",rows:3,maxlength:400}),extra=h("input",{maxlength:120,placeholder:"Outro produto (opcional)"}),hp=h("input",{name:"site",tabindex:-1,autocomplete:"off",style:"position:absolute;left:-9999px",value:""});
+const list=h("div");const dl=()=>list.replaceChildren(...CART.map((it,i)=>h("div",{class:"row",style:"margin-bottom:8px"},h("span",{style:"flex:1"},it.name),h("input",{type:"number",min:1,max:999,value:it.qty,style:"width:80px;margin:0","aria-label":"Quantidade de "+it.name,on:{change:e=>{it.qty=Math.max(1,Math.min(999,parseInt(e.target.value)||1));saveCart()}}}),h("button",{type:"button",class:"chip",on:{click:()=>{CART.splice(i,1);saveCart();dl();go()}}},"Remover"))));dl();
+const err=h("div",{role:"alert",style:"color:#c0392b"});let last=0;
+f.append(h("p",{class:"mut"},"Pedimos apenas o necessário. Não coletamos CPF, documentos ou endereço completo."),h("label",{for:"n"},"Seu nome"),nome,h("label",{},"Produtos desejados"),list,extra,h("label",{for:"c"},"Cidade (se precisar de entrega)"),cid,h("label",{for:"o"},"Observações (opcional)"),obs,hp,err,h("button",{class:"btn b2",type:"submit"},"Enviar pedido pelo WhatsApp"));
+f.addEventListener("submit",e=>{e.preventDefault();if(hp.value)return;if(Date.now()-last<3000)return;const n=nome.value.trim();const ex=extra.value.trim();if(!n){err.textContent="Informe seu nome.";return}if(!CART.length&&!ex){err.textContent="Adicione ao menos um produto.";return}last=Date.now();
+const lines=CART.map(i=>"- "+i.name+" (quantidade: "+i.qty+")");if(ex)lines.push("- "+ex);
+const msg="Olá! Vim pelo site da Agro Hott e gostaria de solicitar informações sobre "+(lines.length>1?"os produtos abaixo":"o produto abaixo")+":\n\n"+lines.join("\n")+"\n\nNome: "+n+(cid.value.trim()?"\nCidade: "+cid.value.trim():"")+(obs.value.trim()?"\nObservações: "+obs.value.trim():"")+"\n\nGostaria de saber a disponibilidade, o valor e as condições de compra. Poderiam me ajudar?";
+window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank","noopener")});
+return h("section",{},h("div",{class:"w doc"},h("h2",{},"Seu pedido"),f))}
+function contact(){const m=CFG.mapa&&/^https:\/\/www\.google\.com\/maps\/embed/.test(CFG.mapa);
+return h("section",{id:"contato"},h("div",{class:"w"},h("h2",{},"Localização e contato"),h("div",{class:"grid"},h("div",{},h("p",{},h("b",{},"Endereço: "),ph(CFG.endereco)),h("p",{},h("b",{},"Horário: "),ph(CFG.horario)),h("p",{},h("b",{},"WhatsApp: "),"+55 33 98453-0234"),h("div",{class:"row"},h("a",{class:"btn b2 sm",href:"https://wa.me/"+WA,rel:"noopener"},"WhatsApp"),h("a",{class:"btn b1 sm",href:IG,rel:"noopener"},"Instagram"))),m?h("iframe",{src:CFG.mapa,title:"Mapa da Agro Hott",loading:"lazy",referrerpolicy:"no-referrer"}):h("div",{class:"msg"},"Mapa do Google Maps será exibido aqui quando o endereço for cadastrado."))))}
+const L={
+termos:["Termos de Uso",[["Aceitação","Ao usar este site, você concorda com estes termos. Se não concordar, não utilize o site."],["Finalidade","O site apresenta produtos da Agro Hott Agropecuária e facilita o contato por WhatsApp. Não há pagamento online: preço, estoque e condições são confirmados no atendimento."],["Informações e preços","Fazemos o possível para manter o catálogo atualizado, mas descrições, imagens e valores podem mudar sem aviso e não constituem oferta vinculante até a confirmação pelo atendimento."],["Uso adequado","É proibido tentar alterar o site, acessar áreas restritas, enviar conteúdo ilícito ou realizar requisições automatizadas abusivas."],["Propriedade intelectual","Marca, logotipo, textos e imagens pertencem à Agro Hott ou a seus licenciantes. Veja a Política de Direitos de Imagem."],["Links externos","WhatsApp e Instagram são serviços de terceiros, com termos e políticas próprios."],["Alterações e foro","Estes termos podem ser atualizados. Fica eleito o foro da comarca do domicílio do consumidor, nos termos da lei."]]],
+privacidade:["Política de Privacidade",[["Quem somos","Controlador: AGRO HOTT AGROPECUÁRIA, CNPJ: {cnpj}, endereço: {end}. Contato para assuntos de dados: {email}."],["Dados coletados","Ao montar um pedido: nome, produtos e quantidades, cidade (opcional) e observações (opcional). Não pedimos CPF, documentos nem endereço completo. O site também guarda no seu aparelho a lista de produtos e sua escolha de cookies."],["Finalidade e base legal","Usamos os dados para atender sua solicitação e responder pelo WhatsApp (execução de procedimentos preliminares a contrato e legítimo interesse, art. 7º, V e IX, LGPD). Cookies não essenciais só com seu consentimento."],["Como o pedido é enviado","O site monta a mensagem no seu aparelho e abre o WhatsApp. O conteúdo passa a ser tratado conforme a política do WhatsApp e, depois, pelo nosso atendimento."],["Compartilhamento","Não vendemos dados. Podem ter acesso prestadores de hospedagem e de mensagens (WhatsApp/Meta) e autoridades, quando exigido por lei."],["Armazenamento","Mantemos conversas de atendimento pelo tempo necessário à solicitação e a obrigações legais; depois, eliminamos ou anonimizamos."],["Seus direitos","Confirmação do tratamento, acesso, correção, anonimização, portabilidade, eliminação, informação sobre compartilhamento e revogação do consentimento (art. 18, LGPD)."],["Como solicitar","Envie sua solicitação pelo WhatsApp +55 33 98453-0234 ou pelo e-mail {email}. Você também pode reclamar à ANPD."]]],
+cookies:["Política de Cookies",[["O que usamos","Armazenamento essencial no aparelho: lista de pedido e registro da sua escolha de cookies. Sem eles o site não funciona como esperado."],["Não essenciais","Hoje este site não usa cookies de publicidade ou análise. Se isso mudar, só serão ativados após seu aceite."],["Sua escolha","No aviso do site você pode aceitar, recusar ou personalizar. Nenhuma opção não essencial vem marcada. Para mudar depois, use o botão abaixo."]]],
+imagem:["Política de Direitos de Imagem",[["Conteúdo do site","Fotografias, vídeos, marca, logotipo e textos são protegidos pela Lei 9.610/1998 e pela legislação de marcas. É proibida a reprodução sem autorização por escrito."],["Imagens de terceiros","Imagens de fornecedores e fabricantes são usadas conforme licença ou autorização e permanecem de seus titulares."],["Imagens de pessoas","Fotos ou vídeos com pessoas identificáveis só são publicados com autorização expressa (art. 20, Código Civil; art. 5º, X, CF). Para pedir a retirada, fale pelo WhatsApp."],["Violações","Se acreditar que algo viola seus direitos, informe o conteúdo e o link; analisaremos e removeremos quando cabível."]]],
+dados:["Proteção de Dados (LGPD)",[["Compromisso","Tratamos dados pessoais conforme a Lei 13.709/2018, com minimização, finalidade, transparência e segurança."],["Medidas de segurança","HTTPS, área administrativa restrita a pessoas autorizadas, validação de entradas e limitação de acesso aos dados."],["Incidentes","Em caso de incidente com risco relevante, comunicaremos os titulares e a ANPD, nos termos da lei."],["Encarregado (DPO)","Responsável: {resp}. Contato: {email}."],["Direitos","Veja os direitos e o canal de solicitação na Política de Privacidade."]]]};
+function legal(k){const[t,s]=L[k];const fill=x=>x.replace("{cnpj}",CFG.cnpj||"[a preencher]").replace("{end}",CFG.endereco||"[a preencher]").replace("{email}",CFG.email||"[a preencher]").replace("{resp}",CFG.resp||"[a preencher]");
+return h("section",{},h("div",{class:"w doc"},h("h1",{},t),h("p",{class:"mut"},"Última atualização: dezembro de 2026."),s.map(([a,b])=>[h("h2",{},a),h("p",{},fill(b))]),k==="cookies"?h("button",{class:"btn b1",on:{click:()=>{ls.set("ah_ck",null);ckBanner(true)}}},"Alterar preferências de cookies"):""))}
+function nf(){return h("section",{},h("div",{class:"w",style:"text-align:center"},h("h1",{},"Página não encontrada"),h("p",{},"O endereço não existe ou foi movido."),h("a",{class:"btn b1",href:"#inicio"},"Voltar ao início")))}
+function ckBanner(force){if(ls.get("ah_ck",null)&&!force)return;const w=$("#ckw");const an=h("input",{type:"checkbox",id:"ckan"});const set=v=>{ls.set("ah_ck",v);w.replaceChildren()};
+const box=h("div",{class:"ck",role:"dialog","aria-label":"Cookies"},h("b",{},"Sua privacidade"),h("p",{class:"mut"},"Usamos apenas armazenamento essencial. Cookies não essenciais só com seu consentimento."),h("div",{class:"row"},h("input",{type:"checkbox",id:"ckan"}),h("label",{for:"ckan",style:"margin-top:-8px"},"Permitir análise (não essencial)")),h("div",{class:"row"},h("button",{class:"btn b1 sm",on:{click:()=>set({a:true})}},"Aceitar"),h("button",{class:"btn b3 sm",style:"color:var(--tx)",on:{click:()=>set({a:false})}},"Recusar"),h("button",{class:"btn b3 sm",style:"color:var(--tx)",on:{click:()=>set({a:$("#ckan").checked})}},"Salvar escolha"),h("a",{href:"#cookies"},"Saiba mais")));w.replaceChildren(box);$("#ckan",box)}
+function admin(){const w=h("section",{},h("div",{class:"w"}));const d=w.firstChild;
+if(!ADMIN){d.append(h("h2",{},"Área restrita"));
+if(!SB){d.append(h("p",{},"Configure o Supabase para ativar o painel."));return w}
+if(USER){d.append(h("p",{},"O e-mail "+USER+" não está autorizado."),h("button",{class:"btn b1",on:{click:()=>SB.auth.signOut()}},"Sair"));return w}
+const em=h("input",{type:"email",required:"",maxlength:120,autocomplete:"email"}),ms=h("div",{role:"status"});
+const lf=h("form",{},h("p",{},"Entre com seu e-mail de administrador. Enviaremos um link de acesso."),h("label",{},"E-mail"),em,ms,h("button",{class:"btn b1",type:"submit"},"Receber link"));
+lf.addEventListener("submit",async e=>{e.preventDefault();const{error}=await SB.auth.signInWithOtp({email:em.value.trim(),options:{emailRedirectTo:location.origin+location.pathname+"#admin"}});ms.textContent=error?"Não foi possível enviar. Tente novamente em instantes.":"Link enviado. Confira seu e-mail."});
+d.append(lf);return w}
+d.append(h("button",{class:"chip",style:"float:right",on:{click:()=>SB.auth.signOut()}},"Sair"));
+const pf=h("form",{},h("h3",{},"Produto"));const F={};
+[["name","Nome",80],["category","Categoria",40],["price","Preço (deixe vazio se não informar)",12],["image","URL da imagem (https)",500],["desc","Descrição",300]].forEach(([k,l,m])=>{F[k]=k==="desc"?h("textarea",{rows:3,maxlength:m}):h("input",{maxlength:m,list:k==="category"?"cats":null});pf.append(h("label",{},l),F[k])});
+F.feat=h("input",{type:"checkbox",style:"width:auto"});pf.append(h("datalist",{id:"cats"},[...new Set(PRODS.map(p=>p.category))].map(c=>h("option",{value:c}))),h("label",{},F.feat," Destacar na página inicial"));let eid=null;
+const st=h("div",{role:"status"});pf.append(st,h("button",{class:"btn b1",type:"submit"},"Salvar produto"));
+pf.addEventListener("submit",async e=>{e.preventDefault();const name=F.name.value.trim();if(!name){st.textContent="Informe o nome.";return}const img=F.image.value.trim();if(img&&!ok(img)){st.textContent="Imagem deve começar com https://";return}
+const pr=F.price.value.trim().replace(",",".");const price=pr===""?null:Number(pr);if(pr!==""&&!(price>=0)){st.textContent="Preço inválido.";return}
+const id=eid||"p"+Date.now().toString(36);try{await DB.doc("products/"+id).set({name,category:F.category.value.trim(),price,image:img,desc:F.desc.value.trim(),featured:F.feat.checked});st.textContent="Salvo.";eid=null;pf.reset()}catch(x){st.textContent="Não foi possível salvar."}});
+const lst=h("div",{class:"tbl"},PRODS.map(p=>h("div",{class:"row",style:"margin:6px 0"},h("span",{style:"flex:1"},p.name+(p.featured?" ★":"")),h("button",{class:"chip",on:{click:()=>{eid=p.id;F.name.value=p.name;F.category.value=p.category||"";F.price.value=p.price??"";F.image.value=p.image||"";F.desc.value=p.desc||"";F.feat.checked=!!p.featured;pf.scrollIntoView()}}},"Editar"),h("button",{class:"chip",on:{click:async()=>{if(confirm&&window.__c!==0){}try{await DB.doc("products/"+p.id).delete()}catch(x){}}}},"Excluir"))));
+const cf=h("form",{},h("h3",{},"Informações comerciais"));const C={};[["razao","Razão social"],["cnpj","CNPJ"],["endereco","Endereço"],["horario","Horário de funcionamento"],["email","E-mail para LGPD"],["resp","Responsável/encarregado de dados"],["mapa","URL de incorporação do Google Maps (https://www.google.com/maps/embed...)"]].forEach(([k,l])=>{C[k]=h("input",{value:CFG[k]||"",maxlength:600});cf.append(h("label",{},l),C[k])});const cs=h("div",{role:"status"});cf.append(cs,h("button",{class:"btn b1",type:"submit"},"Salvar informações"));
+cf.addEventListener("submit",async e=>{e.preventDefault();const o={};for(const k in C)o[k]=C[k].value.trim();if(o.mapa&&!/^https:\/\/www\.google\.com\/maps\/embed/.test(o.mapa)){cs.textContent="Use o link de incorporação do Google Maps.";return}try{await DB.doc("config/site").set(o);cs.textContent="Salvo."}catch(x){cs.textContent="Não foi possível salvar."}});
+d.append(h("h2",{},"Painel administrativo"),pf,h("h3",{},"Produtos cadastrados"),lst,cf);return w}
+let SB=null;
+async function load(){try{const[p,c]=await Promise.all([SB.from("products").select("id,data"),SB.from("config").select("id,data")]);PRODS=(p.data||[]).map(r=>({id:r.id,...r.data})).sort((a,b)=>(a.name||"").localeCompare(b.name||""));const cf=(c.data||[]).find(r=>r.id==="site");if(cf)CFG={...DEF,...cf.data}}catch(x){}}
+async function chk(sess){USER=sess?.user?.email||null;ADMIN=false;if(USER){const r=await SB.from("admins").select("email").limit(1);ADMIN=!!(r.data&&r.data.length)}}
+async function boot(){$("#yr").textContent=new Date().getFullYear();addEventListener("hashchange",go);go();ckBanner();
+if(!window.supabase||SB_URL.startsWith("COLE"))return;
+SB=supabase.createClient(SB_URL,SB_KEY,{auth:{flowType:"pkce"}});
+DB={doc:p=>{const[t,id]=p.split("/");const done=async r=>{if(r.error)throw r.error;await load();go();alert("Salvo.")};return{set:async d=>done(await SB.from(t).upsert({id,data:d})),delete:async()=>done(await SB.from(t).delete().eq("id",id))}}};
+SB.auth.onAuthStateChange(async(ev,sess)=>{await chk(sess);if(location.search)history.replaceState(null,"",location.pathname+"#admin");go()});
+const{data}=await SB.auth.getSession();await chk(data.session);await load();go()}
+boot();
+</script>
+</body>
+</html>
